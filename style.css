@@ -1,0 +1,57 @@
+/* إعدادات الخطوط والأحجام الكبيرة */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* لون رمادي مائل للخضرة مريح جداً */
+    color: #333;
+    font-size: 20px; /* حجم كبير افتراضي للأشخاص ضعاف البصر */
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* العناوين الافتراضية في الصفحات (تأخذ اللون الكحلي الداكن المريح للعين) */
+h1, h2, h3 {
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+/* العناوين تكون بيضاء فقط عندما تكون داخل الهيدر الداكن أو شريط التنقل */
+.hero h1, .header-page h1, nav h2, .header-page h2 {
+    color: #ffffff; /* اللون الأبيض */
+}
+
+/* الحاويات */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* الأزرار بشكل طبي (زوايا مستديرة وألوان هادئة) */
+.btn {
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    border-radius: 30px; /* زوايا مستديرة توحي بالراحة */
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary { background-color: #3498db; color: white; }
+.btn-success { background-color: #2ecc71; color: white; }
+
+/* الجداول بشكل نظيف */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+th, td {
+    padding: 20px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
